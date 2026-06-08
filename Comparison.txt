@@ -1,0 +1,29 @@
+Compare the standard Quick-Find UF with Weighted Quick-Union UF.
+N=100, T=100
+Elapsed time : QF = 9.36271 AND W QU =  0.089345
+
+N=50, T=100
+Elapsed time : QF = 0.647984 AND W QU = 0.0348377
+
+N=150, T=100
+Elapsed time : QF = 48.8913 AND W QU = 0.158432
+
+N=200, T=50
+Elapsed time : QF = 177.231 AND W QU = 0.126797
+
+N=50, T=200
+Elapsed time : QF =1.45632  AND W QU = 0.055908
+
+As we can see Weighted Quick-Union is much quicker than Quick-Find. For small values of n and t the difference doesn't matter much but for large values it is huge. 
+
+What was your initial hypothesis and does the result support this?
+My hypothesis was that Weighted Quick-Union UF would be much faster as it's time complexity is much smaller and the result supports this completely.
+
+What is the largest values of n that PercolationStats can handle in less than one minute on your computer when performing T = 100 trials?
+
+Quick-Find UF : N = 150 
+In my trials I'm getting time=109.753s for n=160 and for n=150 i get time=48.8913s so I would say 150 is the biggest value it can handle under a minute though the time taken fluctuates.
+
+Weighted Quick-Union UF : N = 1750
+In my trials I'm getting time=70.6443 for n= 1800 and for n=1750 i get time=43.038 so I would say 1750 is the biggest value it can handle under a minute.
+
